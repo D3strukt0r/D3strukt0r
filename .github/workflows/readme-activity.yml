@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: read
 
 jobs:
   build:
@@ -33,11 +34,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Squash into previous update commit if applicable
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           MSG="docs(readme): update profile"
           if [ "$(git log -1 --format=%s)" != "$MSG" ]; then exit 0; fi
           if ! git rev-parse --verify HEAD~1 >/dev/null 2>&1; then exit 0; fi
           if [ "$(git log -1 --skip=1 --format=%s)" != "$MSG" ]; then exit 0; fi
+          # An open PR may contain the previous update commit; replacing it would cause conflicts
+          if [ "$(gh pr list --state open --json number --jq length)" != "0" ]; then exit 0; fi
           git reset --soft HEAD~2
           git commit -m "$MSG"
           git push --force-with-lease
