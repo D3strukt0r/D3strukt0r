@@ -35,11 +35,11 @@
 ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#492](https://github.com/complianz/complianz-gdpr/issues/492) in [complianz/complianz-gdpr](https://github.com/complianz/complianz-gdpr)
-2. 🗣 Commented on [#1830](https://github.com/element-hq/ess-helm/issues/1830#issuecomment-7662047541) in [element-hq/ess-helm](https://github.com/element-hq/ess-helm)
-3. ❗ Opened issue [#56065](https://github.com/Automattic/jetpack/issues/56065) in [Automattic/jetpack](https://github.com/Automattic/jetpack)
-4. 🗣 Commented on [#1830](https://github.com/element-hq/ess-helm/issues/1830#issuecomment-7594106212) in [element-hq/ess-helm](https://github.com/element-hq/ess-helm)
-5. ❗ Opened issue [#6421](https://github.com/rspamd/rspamd/issues/6421) in [rspamd/rspamd](https://github.com/rspamd/rspamd)
+1. 🎉 Merged PR [#126](https://github.com/Team-MaRo/wundexpertinplus/pull/126) in [Team-MaRo/wundexpertinplus](https://github.com/Team-MaRo/wundexpertinplus)
+2. 🎉 Merged PR [#295](https://github.com/Team-MaRo/weleda-webcenter-text-export/pull/295) in [Team-MaRo/weleda-webcenter-text-export](https://github.com/Team-MaRo/weleda-webcenter-text-export)
+3. 🎉 Merged PR [#144](https://github.com/Team-MaRo/d3strukt0r-portfolio/pull/144) in [Team-MaRo/d3strukt0r-portfolio](https://github.com/Team-MaRo/d3strukt0r-portfolio)
+4. ℹ️ Assigned PR [#144](https://github.com/Team-MaRo/d3strukt0r-portfolio/pull/144) in [Team-MaRo/d3strukt0r-portfolio](https://github.com/Team-MaRo/d3strukt0r-portfolio)
+5. ℹ️ Assigned PR [#126](https://github.com/Team-MaRo/wundexpertinplus/pull/126) in [Team-MaRo/wundexpertinplus](https://github.com/Team-MaRo/wundexpertinplus)
 <!--END_SECTION:activity-->
 
 ---
