@@ -35,11 +35,11 @@
 ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#492](https://github.com/complianz/complianz-gdpr/issues/492) in [complianz/complianz-gdpr](https://github.com/complianz/complianz-gdpr)
-2. 🗣 Commented on [#1830](https://github.com/element-hq/ess-helm/issues/1830#issuecomment-7662047541) in [element-hq/ess-helm](https://github.com/element-hq/ess-helm)
-3. ❗ Opened issue [#56065](https://github.com/Automattic/jetpack/issues/56065) in [Automattic/jetpack](https://github.com/Automattic/jetpack)
-4. 🗣 Commented on [#1830](https://github.com/element-hq/ess-helm/issues/1830#issuecomment-7594106212) in [element-hq/ess-helm](https://github.com/element-hq/ess-helm)
-5. ❗ Opened issue [#6421](https://github.com/rspamd/rspamd/issues/6421) in [rspamd/rspamd](https://github.com/rspamd/rspamd)
+1. 🎉 Merged PR [#310](https://github.com/8go/matrix-commander-rs/pull/310) in [8go/matrix-commander-rs](https://github.com/8go/matrix-commander-rs)
+2. ❗ Opened issue [#446](https://github.com/tiagozip/cap/issues/446) in [tiagozip/cap](https://github.com/tiagozip/cap)
+3. 🗣 Commented on [#138203](https://github.com/microsoft/winget-pkgs/issues/138203#issuecomment-8202052292) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+4. 🗣 Commented on [#137777](https://github.com/microsoft/winget-pkgs/issues/137777#issuecomment-8202051601) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+5. 🗣 Commented on [#4353](https://github.com/Rem0o/FanControl.Releases/issues/4353#issuecomment-8193835576) in [Rem0o/FanControl.Releases](https://github.com/Rem0o/FanControl.Releases)
 <!--END_SECTION:activity-->
 
 ---
